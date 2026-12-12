@@ -1,5 +1,7 @@
 # Electrodynamics for Minecraft 26.1.2
 
+[**Optimization report, benchmark data, and plots**](optimization.md) · [Reproduction and contribution guide](CONTRIBUTING.md)
+
 An unofficial modified compatibility port of [Electrodynamics](https://github.com/aurilisdev/Electrodynamics), originally created by Sebastian Siljuholtet Johansen (aurilisdev), with skip999 and upstream contributors. See the [original downloads and attribution](licenses/UPSTREAM.md) and unchanged [license](LICENSE.txt).
 
 ## Requirements

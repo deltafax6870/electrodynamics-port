@@ -70,3 +70,9 @@ repo/
 /*_err.txt
 /PORTING_NOTES*.md
 /OUTPUT*.txt
+
+# Local upstream scratch and development output
+parked/
+idesetup/
+output.txt
+capeplayers.txt

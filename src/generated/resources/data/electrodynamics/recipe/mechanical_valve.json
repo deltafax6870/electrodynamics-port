@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:gears/bronze",
+    "I": "#c:gears/iron",
+    "L": "minecraft:lever",
+    "S": "#c:plates/steel"
+  },
+  "pattern": [
+    "SLS",
+    "BIB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:mechanicalvalve"
+  }
+}

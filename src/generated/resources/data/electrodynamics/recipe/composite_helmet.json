@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "electrodynamics:glassaluminum",
+    "P": "electrodynamics:compositeplating"
+  },
+  "pattern": [
+    "PPP",
+    "PGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:compositearmorhelmet"
+  }
+}

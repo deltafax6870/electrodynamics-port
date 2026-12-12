@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "electrodynamics:coil",
+    "D": "#c:dusts/redstone",
+    "G": "#c:gears/tin",
+    "I": "#c:plates/iron",
+    "P": "#c:glass_panes",
+    "R": "#c:rods/steel"
+  },
+  "pattern": [
+    "IPI",
+    "CRD",
+    "IGI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:pressuregauge"
+  }
+}

@@ -1,0 +1,37 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Fetch pinned Voltaic compatibility dependency
+        run: |
+          mkdir -p .local/dependencies
+          curl --fail --location --retry 3 https://github.com/deltafax6870/voltaic-port/releases/download/v26.1.2-1.2.4-port.2/Voltaic-26.1.2-1.2.4-port26.1.2.2.jar --output .local/dependencies/voltaic.jar
+          echo "e11179422b5ee80beda789acdef5740f00e4ede1319f237fc4503efd881a8a9d  .local/dependencies/voltaic.jar" | sha256sum --check
+      - name: Build all production sources
+        run: ./gradlew --no-daemon -Porg.gradle.java.installations.fromEnv=JAVA_HOME_21_X64,JAVA_HOME_25_X64 -PvoltaicJar="$GITHUB_WORKSPACE/.local/dependencies/voltaic.jar" build --console=plain
+      - name: Validate server before release
+        timeout-minutes: 10
+        run: ./gradlew --no-daemon -Porg.gradle.java.installations.fromEnv=JAVA_HOME_21_X64,JAVA_HOME_25_X64 -PvoltaicJar="$GITHUB_WORKSPACE/.local/dependencies/voltaic.jar" -PportNativeChecks runNativeCheckServer --console=plain
+      - name: Publish tagged build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" build/libs/*.jar --verify-tag --generate-notes --title "$GITHUB_REF_NAME"

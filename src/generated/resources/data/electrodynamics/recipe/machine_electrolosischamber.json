@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "#c:circuits/ultimate",
+    "E": "electrodynamics:electrolyticseparator",
+    "I": "#c:ingots/chromium",
+    "T": "electrodynamics:upgradetransformer"
+  },
+  "pattern": [
+    "ITI",
+    "TET",
+    "ICI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:electrolosischamber"
+  }
+}

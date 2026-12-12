@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:battery",
+    "C": "#c:circuits/advanced",
+    "G": "minecraft:glow_ink_sac",
+    "L": "#c:leathers",
+    "P": "minecraft:lime_stained_glass_pane"
+  },
+  "pattern": [
+    "LLL",
+    "PCP",
+    "GBG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:nightvisiongoggles"
+  }
+}

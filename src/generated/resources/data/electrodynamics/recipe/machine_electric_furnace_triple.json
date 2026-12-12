@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "#c:circuits/elite",
+    "D": "#c:gems/diamond",
+    "F": "electrodynamics:electricfurnacedouble",
+    "O": "#c:dusts/obsidian"
+  },
+  "pattern": [
+    "COC",
+    "DFD",
+    "COC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:electricfurnacetriple"
+  }
+}

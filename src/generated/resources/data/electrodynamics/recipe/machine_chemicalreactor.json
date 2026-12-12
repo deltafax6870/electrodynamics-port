@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "electrodynamics:glassaluminum",
+    "C": "#c:circuits/advanced",
+    "F": "electrodynamics:gastanksteel",
+    "G": "#c:gears/tin",
+    "M": "electrodynamics:motor",
+    "P": "electrodynamics:gastanksteel",
+    "W": "electrodynamics:wiresilver"
+  },
+  "pattern": [
+    "GFG",
+    "CAM",
+    "WPW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:chemicalreactor"
+  }
+}

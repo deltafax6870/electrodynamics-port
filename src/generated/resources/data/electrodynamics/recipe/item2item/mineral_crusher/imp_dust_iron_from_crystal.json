@@ -1,0 +1,16 @@
+{
+  "type": "electrodynamics:mineral_crusher_recipe",
+  "group": "electrodynamics",
+  "iteminputs": [
+    {
+      "count": 1,
+      "ingredient": "electrodynamics:crystaliron"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "electrodynamics:impuredustiron"
+  },
+  "ticks": 200,
+  "usagepertick": 450.0
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:wires/insulated_iron",
+    "#c:dyes/light_blue"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wireinsulatedironlightblue"
+  }
+}

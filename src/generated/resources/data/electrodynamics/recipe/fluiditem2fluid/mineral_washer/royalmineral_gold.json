@@ -1,0 +1,22 @@
+{
+  "type": "electrodynamics:mineral_washer_recipe",
+  "fluidinputs": [
+    {
+      "amount": 1000,
+      "tag": "c:aquaregia"
+    }
+  ],
+  "group": "electrodynamics",
+  "iteminputs": [
+    {
+      "count": 1,
+      "ingredient": "#minecraft:gold_ores"
+    }
+  ],
+  "output": {
+    "amount": 4000,
+    "id": "electrodynamics:fluidroyalmineralgold"
+  },
+  "ticks": 200,
+  "usagepertick": 400.0
+}

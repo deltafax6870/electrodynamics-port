@@ -1,0 +1,14 @@
+{
+	"credit": "aurilisdev",
+	"parent": "electrodynamics:block/carbynebatterybox",
+	"ambientocclusion": "false",
+	"texture_size": [
+		64,
+		64
+	],
+	"textures": {
+		"all": "electrodynamics:block/model/carbynebatterybox3",
+		"0": "electrodynamics:block/model/carbynebatterybox3",
+		"particle": "voltaic:block/steelcasing"
+	}
+}

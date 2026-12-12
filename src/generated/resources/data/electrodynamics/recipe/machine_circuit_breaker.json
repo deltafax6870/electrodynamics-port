@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:relay",
+    "C": "#c:circuits/basic",
+    "F": "electrodynamics:ceramicfuse",
+    "S": "#c:plates/steel"
+  },
+  "pattern": [
+    "SCS",
+    "FBF",
+    "SCS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:circuitbreaker"
+  }
+}

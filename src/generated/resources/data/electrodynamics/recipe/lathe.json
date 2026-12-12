@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "#c:plates/aluminum",
+    "C": "#c:circuits/elite",
+    "M": "electrodynamics:motor",
+    "W": "electrodynamics:wiremill"
+  },
+  "pattern": [
+    "AMA",
+    "MCM",
+    "AWA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:lathe"
+  }
+}

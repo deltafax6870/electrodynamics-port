@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:battery",
+    "C": "#c:circuits/basic",
+    "M": "electrodynamics:motor",
+    "P": "#c:plates/steel",
+    "W": "#c:wires/insulated_copper"
+  },
+  "pattern": [
+    "PCP",
+    "MWM",
+    "B B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:servoleggings"
+  }
+}

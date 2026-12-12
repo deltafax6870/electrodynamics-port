@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "electrodynamics:mineralcrusher",
+    "D": "#c:gems/diamond",
+    "E": "#c:circuits/elite",
+    "M": "electrodynamics:motor"
+  },
+  "pattern": [
+    "EDE",
+    "MCM",
+    "EDE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:mineralcrusherdouble"
+  }
+}

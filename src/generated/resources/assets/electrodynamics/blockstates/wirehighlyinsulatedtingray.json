@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": {
+      "type": "voltaic:voltaiccableloader",
+      "inventory": "electrodynamics:block/wire/wirehighlyinsulatedtingray_side",
+      "none": "electrodynamics:block/wire/wirehighlyinsulatedtingray_none",
+      "wire": "electrodynamics:block/wire/wirehighlyinsulatedtingray_side"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "electrodynamics:compositeplating",
+    "S": "#c:plates/steel"
+  },
+  "pattern": [
+    "P P",
+    "PSP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:compositearmorboots"
+  }
+}

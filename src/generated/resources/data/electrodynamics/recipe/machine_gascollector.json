@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "electrodynamics:motor",
+    "P": "#c:plates/stainlesssteel",
+    "S": "#c:plates/steel",
+    "V": "electrodynamics:mechanicalvalve"
+  },
+  "pattern": [
+    "SSS",
+    "PMV",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:gascollector"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:lithiumbattery",
+    "S": "#c:plates/stainlesssteel",
+    "W": "#c:wires/insulated_gold"
+  },
+  "pattern": [
+    "BBB",
+    "SWS",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:lithiumbatterybox"
+  }
+}

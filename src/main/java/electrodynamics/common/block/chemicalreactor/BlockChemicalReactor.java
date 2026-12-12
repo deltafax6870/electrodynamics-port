@@ -1,0 +1,50 @@
+package electrodynamics.common.block.chemicalreactor;
+
+import javax.annotation.Nullable;
+
+import electrodynamics.common.tile.machines.chemicalreactor.TileChemicalReactor;
+import electrodynamics.registers.ElectrodynamicsBlocks;
+import net.minecraft.core.BlockPos;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.state.BlockState;
+import voltaic.common.block.states.VoltaicBlockStates;
+import voltaic.common.block.voxelshapes.VoxelShapeProvider;
+import voltaic.prefab.block.GenericMachineBlock;
+
+public class BlockChemicalReactor extends GenericMachineBlock {
+    public BlockChemicalReactor(Identifier id) {
+	super(TileChemicalReactor::new, VoxelShapeProvider.DEFAULT, id);
+    }
+
+    @Override
+    protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
+	return super.canSurvive(state, level, pos) && level.getBlockState(pos.offset(0, 1, 0)).canBeReplaced()
+		&& level.getBlockState(pos.offset(0, 2, 0)).canBeReplaced();
+    }
+
+    @Override
+    protected ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state,
+	    boolean includeComponents) {
+	// NOTE: BlockEntity.saveToItem(ItemStack, HolderLookup.Provider) was removed in
+	// 1.21.4, so block-entity data is no longer copied onto the cloned stack here.
+	return super.getCloneItemStack(level, pos, state, includeComponents);
+    }
+
+    @Override
+    public void setPlacedBy(Level level, BlockPos pos, BlockState pState, @Nullable LivingEntity pPlacer,
+	    ItemStack pStack) {
+	super.setPlacedBy(level, pos, pState, pPlacer, pStack);
+	level.setBlockAndUpdate(pos.offset(BlockChemicalReactorExtra.Location.MIDDLE.offsetUpFromParent),
+		ElectrodynamicsBlocks.BLOCK_CHEMICALREACTOREXTRA_MIDDLE.get().defaultBlockState()
+			.setValue(VoltaicBlockStates.WATERLOGGED, false)
+			.setValue(VoltaicBlockStates.FACING, pState.getValue(VoltaicBlockStates.FACING)));
+	level.setBlockAndUpdate(pos.offset(BlockChemicalReactorExtra.Location.TOP.offsetUpFromParent),
+		ElectrodynamicsBlocks.BLOCK_CHEMICALREACTOREXTRA_TOP.get().defaultBlockState()
+			.setValue(VoltaicBlockStates.WATERLOGGED, false)
+			.setValue(VoltaicBlockStates.FACING, pState.getValue(VoltaicBlockStates.FACING)));
+    }
+}

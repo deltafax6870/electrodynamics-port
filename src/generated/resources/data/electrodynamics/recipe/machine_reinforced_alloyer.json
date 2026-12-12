@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "electrodynamics:energizedalloyer",
+    "C": "electrodynamics:compositeplating",
+    "S": "#c:plates/stainlesssteel",
+    "T": "electrodynamics:titaniumheatcoil"
+  },
+  "pattern": [
+    "CSC",
+    "SAS",
+    "CTC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:reinforcedalloyer"
+  }
+}

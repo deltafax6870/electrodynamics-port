@@ -1,0 +1,20 @@
+{
+  "values": [
+    "electrodynamics:wireinsulatedcopperblack",
+    "electrodynamics:wireinsulatedcopperred",
+    "electrodynamics:wireinsulatedcopperwhite",
+    "electrodynamics:wireinsulatedcoppergreen",
+    "electrodynamics:wireinsulatedcopperblue",
+    "electrodynamics:wireinsulatedcopperyellow",
+    "electrodynamics:wireinsulatedcopperbrown",
+    "electrodynamics:wireinsulatedcopperorange",
+    "electrodynamics:wireinsulatedcopperlime",
+    "electrodynamics:wireinsulatedcopperlightblue",
+    "electrodynamics:wireinsulatedcoppercyan",
+    "electrodynamics:wireinsulatedcopperpurple",
+    "electrodynamics:wireinsulatedcoppermagenta",
+    "electrodynamics:wireinsulatedcopperpink",
+    "electrodynamics:wireinsulatedcopperlightgray",
+    "electrodynamics:wireinsulatedcoppergray"
+  ]
+}

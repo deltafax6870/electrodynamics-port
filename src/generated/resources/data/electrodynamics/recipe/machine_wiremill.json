@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:circuits/basic",
+    "G": "#c:gears/bronze",
+    "M": "electrodynamics:motor",
+    "P": "#c:plates/steel"
+  },
+  "pattern": [
+    "PBP",
+    "MGM",
+    "PGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wiremill"
+  }
+}

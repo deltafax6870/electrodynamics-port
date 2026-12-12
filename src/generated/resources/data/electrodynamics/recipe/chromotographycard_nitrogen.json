@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "#c:circuits/basic",
+    "G": "#c:gems/emerald",
+    "P": "#c:plates/stainlesssteel",
+    "W": "electrodynamics:wireiron"
+  },
+  "pattern": [
+    " G ",
+    "WPW",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:chromotographycardnitrogen"
+  }
+}

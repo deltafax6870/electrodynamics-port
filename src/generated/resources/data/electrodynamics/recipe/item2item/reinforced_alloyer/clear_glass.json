@@ -1,0 +1,21 @@
+{
+  "type": "electrodynamics:reinforced_alloyer_recipe",
+  "experience": 0.10000000149011612,
+  "group": "electrodynamics",
+  "iteminputs": [
+    {
+      "count": 1,
+      "ingredient": "#c:coal_coke"
+    },
+    {
+      "count": 16,
+      "ingredient": "#c:sands"
+    }
+  ],
+  "output": {
+    "count": 16,
+    "id": "electrodynamics:glassclear"
+  },
+  "ticks": 50,
+  "usagepertick": 50.0
+}

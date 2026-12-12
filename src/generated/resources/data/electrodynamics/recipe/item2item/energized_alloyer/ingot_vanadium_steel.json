@@ -1,0 +1,30 @@
+{
+  "type": "electrodynamics:energized_alloyer_recipe",
+  "experience": 0.30000001192092896,
+  "group": "electrodynamics",
+  "itembi": [
+    {
+      "chance": 0.75,
+      "item": {
+        "count": 1,
+        "id": "electrodynamics:slag"
+      }
+    }
+  ],
+  "iteminputs": [
+    {
+      "count": 8,
+      "ingredient": "#c:ingots/steel"
+    },
+    {
+      "count": 1,
+      "ingredient": "#c:ingots/vanadium"
+    }
+  ],
+  "output": {
+    "count": 8,
+    "id": "electrodynamics:ingotvanadiumsteel"
+  },
+  "ticks": 50,
+  "usagepertick": 50.0
+}

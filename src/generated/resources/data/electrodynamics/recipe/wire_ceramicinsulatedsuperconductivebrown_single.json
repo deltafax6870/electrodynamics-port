@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:wires/ceramic_superconductive",
+    "#c:dyes/brown"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wireceramicinsulatedsuperconductivebrown"
+  }
+}

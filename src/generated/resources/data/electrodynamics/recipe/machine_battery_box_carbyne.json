@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:carbynebattery",
+    "P": "#c:plates/hslasteel",
+    "W": "#c:wires/thick_superconductive"
+  },
+  "pattern": [
+    "BBB",
+    "PWP",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:carbynebatterybox"
+  }
+}

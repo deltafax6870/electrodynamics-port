@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:paper",
+    "C": "#c:circuits/basic",
+    "P": "electrodynamics:pipesteel",
+    "V": "electrodynamics:mechanicalvalve"
+  },
+  "pattern": [
+    " C ",
+    "VPV",
+    " # "
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:fluidpipefilter"
+  }
+}

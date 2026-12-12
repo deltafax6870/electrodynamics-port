@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:wires/thick_iron",
+    "#c:dyes/magenta"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wirehighlyinsulatedironmagenta"
+  }
+}

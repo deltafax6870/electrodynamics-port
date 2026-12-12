@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "electrodynamics:compressoraddontank",
+    "S": "#c:plates/steel",
+    "V": "electrodynamics:mechanicalvalve"
+  },
+  "pattern": [
+    " V ",
+    "SPS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:gastanksteel"
+  }
+}

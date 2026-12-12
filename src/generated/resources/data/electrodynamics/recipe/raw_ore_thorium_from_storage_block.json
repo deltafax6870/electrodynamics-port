@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "electrodynamics:raworeblockthorium"
+  ],
+  "result": {
+    "count": 9,
+    "id": "electrodynamics:raworethorium"
+  }
+}

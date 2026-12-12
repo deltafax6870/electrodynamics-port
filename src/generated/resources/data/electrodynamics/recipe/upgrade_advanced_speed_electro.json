@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "voltaic:upgradebasicspeed",
+    "C": "#c:circuits/advanced",
+    "G": "#c:gears/bronze",
+    "P": "#c:plates/steel",
+    "W": "#c:wires/insulated_copper"
+  },
+  "pattern": [
+    "PGP",
+    "BWB",
+    "CGC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltaic:upgradeadvancedspeed"
+  }
+}

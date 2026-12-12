@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "electrodynamics:compositearmorleggings",
+    "M": "electrodynamics:servoleggings",
+    "S": "#c:plates/hslasteel",
+    "T": "#c:plates/titaniumcarbide"
+  },
+  "pattern": [
+    "TMT",
+    "TST",
+    "TLT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:combatarmorleggings"
+  }
+}

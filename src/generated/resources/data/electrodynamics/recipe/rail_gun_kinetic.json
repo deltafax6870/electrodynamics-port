@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:storage_blocks/stainlesssteel",
+    "C": "#c:circuits/elite",
+    "L": "electrodynamics:lithiumbattery",
+    "P": "#c:plates/stainlesssteel",
+    "R": "#c:rods/stainlesssteel",
+    "S": "electrodynamics:wiresuperconductive",
+    "X": "electrodynamics:upgradetransformer"
+  },
+  "pattern": [
+    "CXS",
+    "LPR",
+    "BCS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:railgunkinetic"
+  }
+}

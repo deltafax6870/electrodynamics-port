@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "#c:plates/aluminum",
+    "C": "electrodynamics:ceramicplate",
+    "E": "#c:circuits/elite",
+    "T": "electrodynamics:titaniumheatcoil"
+  },
+  "pattern": [
+    "ACA",
+    "CTC",
+    "AEA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:energizedalloyer"
+  }
+}

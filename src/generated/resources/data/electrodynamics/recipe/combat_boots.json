@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:compositearmorboots",
+    "H": "electrodynamics:hydraulicboots",
+    "S": "#c:plates/hslasteel",
+    "T": "#c:plates/titaniumcarbide"
+  },
+  "pattern": [
+    "THT",
+    "TST",
+    "TBT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:combatarmorboots"
+  }
+}

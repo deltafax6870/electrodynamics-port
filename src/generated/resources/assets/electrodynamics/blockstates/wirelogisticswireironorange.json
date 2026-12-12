@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": {
+      "type": "voltaic:voltaiccableloader",
+      "inventory": "electrodynamics:block/wire/wirelogisticswireironorange_side",
+      "none": "electrodynamics:block/wire/wirelogisticswireironorange_none",
+      "wire": "electrodynamics:block/wire/wirelogisticswireironorange_side"
+    }
+  }
+}

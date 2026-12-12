@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "voltaic:upgradebasiccapacity",
+    "C": "#c:circuits/advanced",
+    "P": "#c:plates/steel",
+    "W": "#c:wires/insulated_copper"
+  },
+  "pattern": [
+    "PBP",
+    "BWB",
+    "CBC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltaic:upgradeadvancedcapacity"
+  }
+}

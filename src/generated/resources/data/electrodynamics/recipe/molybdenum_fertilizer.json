@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bone_meal",
+    "#c:dusts/molybdenum",
+    "#c:dusts/molybdenum"
+  ],
+  "result": {
+    "count": 8,
+    "id": "electrodynamics:molybdenumfertilizer"
+  }
+}

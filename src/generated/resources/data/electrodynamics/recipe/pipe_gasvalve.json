@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "electrodynamics:gaspipeuninsulatedsteel",
+    "R": "#c:dusts/redstone",
+    "V": "electrodynamics:mechanicalvalve"
+  },
+  "pattern": [
+    "VPR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:gasvalve"
+  }
+}

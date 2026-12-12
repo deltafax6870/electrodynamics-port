@@ -1,0 +1,20 @@
+{
+  "type": "electrodynamics:reinforced_alloyer_recipe",
+  "group": "electrodynamics",
+  "iteminputs": [
+    {
+      "count": 1,
+      "ingredient": "#c:ingots"
+    },
+    {
+      "count": 1,
+      "ingredient": "#c:sands"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "electrodynamics:slag"
+  },
+  "ticks": 50,
+  "usagepertick": 50.0
+}

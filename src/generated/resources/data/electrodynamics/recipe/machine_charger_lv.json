@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:batterybox",
+    "C": "#c:circuits/advanced",
+    "P": "#c:plates/steel",
+    "W": "#c:wires/insulated_copper"
+  },
+  "pattern": [
+    "W W",
+    "PBP",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:chargerlv"
+  }
+}

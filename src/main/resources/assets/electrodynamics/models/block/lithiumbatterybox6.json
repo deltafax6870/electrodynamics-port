@@ -1,0 +1,14 @@
+{
+	"credit": "aurilisdev",
+	"parent": "electrodynamics:block/lithiumbatterybox",
+	"ambientocclusion": "false",
+	"texture_size": [
+		64,
+		64
+	],
+	"textures": {
+		"all": "electrodynamics:block/model/lithiumbatterybox6",
+		"0": "electrodynamics:block/model/lithiumbatterybox6",
+		"particle": "voltaic:block/steelcasing"
+	}
+}

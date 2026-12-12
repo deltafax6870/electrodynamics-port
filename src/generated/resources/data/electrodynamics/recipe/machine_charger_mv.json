@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "#c:circuits/elite",
+    "L": "electrodynamics:chargerlv",
+    "P": "#c:plates/stainlesssteel",
+    "W": "#c:wires/thick_gold"
+  },
+  "pattern": [
+    "W W",
+    "PLP",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:chargermv"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/titaniumcarbide"
+  ],
+  "result": {
+    "count": 9,
+    "id": "electrodynamics:nuggettitaniumcarbide"
+  }
+}

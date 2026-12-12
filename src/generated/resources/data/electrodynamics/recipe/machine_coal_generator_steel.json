@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:furnace",
+    "M": "electrodynamics:motor",
+    "S": "#c:plates/steel"
+  },
+  "pattern": [
+    "SSS",
+    "SFS",
+    "SMS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:coalgenerator"
+  }
+}

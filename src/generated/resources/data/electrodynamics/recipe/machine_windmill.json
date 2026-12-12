@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "#c:gears/iron",
+    "I": "#c:ingots/iron",
+    "M": "electrodynamics:motor",
+    "S": "#c:plates/steel"
+  },
+  "pattern": [
+    " GM",
+    " S ",
+    "ISI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:windmill"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:battery",
+    "D": "electrodynamics:drillheadsteel",
+    "M": "electrodynamics:motor",
+    "P": "#c:plates/steel",
+    "R": "#c:rods/steel"
+  },
+  "pattern": [
+    "DMP",
+    " RB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:electricdrill"
+  }
+}

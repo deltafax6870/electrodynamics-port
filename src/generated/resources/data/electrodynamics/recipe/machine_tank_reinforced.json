@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "electrodynamics:glassclear",
+    "S": "#c:plates/stainlesssteel",
+    "T": "electrodynamics:tanksteel"
+  },
+  "pattern": [
+    "SGS",
+    "GTG",
+    "SGS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:tankreinforced"
+  }
+}

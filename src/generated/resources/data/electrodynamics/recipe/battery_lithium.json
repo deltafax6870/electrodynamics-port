@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "electrodynamics:oxidethionylchloride",
+    "L": "#c:plates/lithium",
+    "S": "#c:plates/steel",
+    "W": "electrodynamics:wiregold"
+  },
+  "pattern": [
+    " L ",
+    "SCS",
+    "SWS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:lithiumbattery"
+  }
+}

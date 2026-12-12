@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "electrodynamics:resourceblocksteel"
+  ],
+  "result": {
+    "count": 9,
+    "id": "electrodynamics:ingotsteel"
+  }
+}

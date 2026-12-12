@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:gears/bronze",
+    "C": "#c:circuits/advanced",
+    "G": "#c:ingots/gold",
+    "M": "electrodynamics:mineralgrinder"
+  },
+  "pattern": [
+    "CGC",
+    "BMB",
+    "CGC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:mineralgrinderdouble"
+  }
+}

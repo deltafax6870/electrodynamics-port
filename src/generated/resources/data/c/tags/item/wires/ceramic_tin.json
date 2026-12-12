@@ -1,0 +1,20 @@
+{
+  "values": [
+    "electrodynamics:wireceramicinsulatedtinblack",
+    "electrodynamics:wireceramicinsulatedtinred",
+    "electrodynamics:wireceramicinsulatedtinwhite",
+    "electrodynamics:wireceramicinsulatedtingreen",
+    "electrodynamics:wireceramicinsulatedtinblue",
+    "electrodynamics:wireceramicinsulatedtinyellow",
+    "electrodynamics:wireceramicinsulatedtinbrown",
+    "electrodynamics:wireceramicinsulatedtinorange",
+    "electrodynamics:wireceramicinsulatedtinlime",
+    "electrodynamics:wireceramicinsulatedtinlightblue",
+    "electrodynamics:wireceramicinsulatedtincyan",
+    "electrodynamics:wireceramicinsulatedtinpurple",
+    "electrodynamics:wireceramicinsulatedtinmagenta",
+    "electrodynamics:wireceramicinsulatedtinpink",
+    "electrodynamics:wireceramicinsulatedtinlightgray",
+    "electrodynamics:wireceramicinsulatedtingray"
+  ]
+}

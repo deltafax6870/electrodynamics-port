@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "electrodynamics:resourceblockaluminum"
+  ],
+  "result": {
+    "count": 9,
+    "id": "electrodynamics:ingotaluminum"
+  }
+}

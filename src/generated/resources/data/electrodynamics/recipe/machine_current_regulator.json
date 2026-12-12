@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "#c:plates/aluminum",
+    "C": "#c:circuits/basic",
+    "D": "electrodynamics:downgradetransformer",
+    "S": "#c:plates/steel",
+    "U": "electrodynamics:upgradetransformer"
+  },
+  "pattern": [
+    "SAS",
+    "DCU",
+    "SAS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:currentregulator"
+  }
+}

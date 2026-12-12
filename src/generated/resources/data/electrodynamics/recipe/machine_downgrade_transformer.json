@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "electrodynamics:coil",
+    "I": "#c:ingots/iron",
+    "S": "#c:ingots/steel",
+    "W": "electrodynamics:wirecopper"
+  },
+  "pattern": [
+    "ISI",
+    "W C",
+    "SIS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:downgradetransformer"
+  }
+}

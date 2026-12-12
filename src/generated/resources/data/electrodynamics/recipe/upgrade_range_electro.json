@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:circuits/basic",
+    "P": "#c:plates/steel",
+    "W": "#c:wires/insulated_copper"
+  },
+  "pattern": [
+    "PWP",
+    "WBW",
+    "PWP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltaic:upgraderange"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "electrodynamics:compositearmorhelmet",
+    "N": "electrodynamics:nightvisiongoggles",
+    "S": "#c:plates/hslasteel",
+    "T": "#c:plates/titaniumcarbide"
+  },
+  "pattern": [
+    "TNT",
+    "TST",
+    "THT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:combatarmorhelmet"
+  }
+}

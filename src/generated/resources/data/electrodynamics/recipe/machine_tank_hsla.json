@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "electrodynamics:glassaluminum",
+    "S": "#c:plates/hslasteel",
+    "T": "electrodynamics:tankreinforced"
+  },
+  "pattern": [
+    "SGS",
+    "GTG",
+    "SGS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:tankhsla"
+  }
+}

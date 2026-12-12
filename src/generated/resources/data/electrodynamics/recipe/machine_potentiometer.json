@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "#c:plates/aluminum",
+    "C": "electrodynamics:ceramicplate",
+    "G": "#minecraft:coals"
+  },
+  "pattern": [
+    "ACA",
+    "CGC",
+    "ACA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:potentiometer"
+  }
+}

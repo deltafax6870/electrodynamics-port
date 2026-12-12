@@ -1,0 +1,63 @@
+package electrodynamics.common.tile.pipelines.fluid;
+
+import electrodynamics.common.block.subtype.SubtypeMachine;
+import electrodynamics.common.inventory.container.tile.ContainerFluidVoid;
+import electrodynamics.registers.ElectrodynamicsTiles;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
+import net.neoforged.neoforge.capabilities.Capabilities;
+import net.neoforged.neoforge.fluids.capability.IFluidHandler.FluidAction;
+import net.neoforged.neoforge.fluids.capability.IFluidHandlerItem;
+import voltaic.prefab.tile.components.IComponentType;
+import voltaic.prefab.tile.components.type.ComponentContainerProvider;
+import voltaic.prefab.tile.components.type.ComponentFluidHandlerSimple;
+import voltaic.prefab.tile.components.type.ComponentInventory;
+import voltaic.prefab.tile.components.type.ComponentTickable;
+import voltaic.prefab.tile.types.GenericMaterialTile;
+import voltaic.prefab.utilities.BlockEntityUtils;
+
+public class TileFluidVoid extends GenericMaterialTile {
+
+    public static final int CAPACITY = 128000;
+
+    public static final int INPUT_SLOT = 0;
+
+    public TileFluidVoid(BlockPos worldPos, BlockState blockState) {
+	super(ElectrodynamicsTiles.TILE_FLUIDVOID.get(), worldPos, blockState);
+	addComponent(new ComponentTickable(this).tickServer(this::tickServer));
+
+	addComponent(new ComponentFluidHandlerSimple(CAPACITY, this, "")
+		.setInputDirections(BlockEntityUtils.MachineDirection.values()));
+	addComponent(new ComponentInventory(this, ComponentInventory.InventoryBuilder.newInv().bucketInputs(1))
+		.valid((slot, stack, i) -> net.neoforged.neoforge.fluids.FluidUtil.getFluidHandler(stack).orElse(null) != null));
+	addComponent(new ComponentContainerProvider(SubtypeMachine.fluidvoid.tag(), this)
+		.createMenu((id, player) -> new ContainerFluidVoid(id, player,
+			requireComponent(IComponentType.Inventory), getCoordsArray())));
+    }
+
+    private void tickServer(Level level, ComponentTickable tick) {
+	ComponentInventory inv = requireComponent(IComponentType.Inventory);
+
+	ComponentFluidHandlerSimple simple = requireComponent(IComponentType.FluidHandler);
+
+	simple.drain(simple.getFluidAmount(), FluidAction.EXECUTE);
+
+	ItemStack input = inv.getItem(INPUT_SLOT);
+
+	if (input.isEmpty())
+	    return;
+
+	IFluidHandlerItem handler = net.neoforged.neoforge.fluids.FluidUtil.getFluidHandler(input).orElse(null);
+
+	if (handler == null)
+	    return;
+
+	handler.drain(Integer.MAX_VALUE, FluidAction.EXECUTE);
+
+	inv.setItem(INPUT_SLOT, handler.getContainer());
+
+    }
+
+}

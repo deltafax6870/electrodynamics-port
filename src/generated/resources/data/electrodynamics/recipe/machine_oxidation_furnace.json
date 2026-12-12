@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "#c:circuits/advanced",
+    "F": "electrodynamics:electricfurnace",
+    "G": "#c:gears/steel",
+    "M": "electrodynamics:motor",
+    "P": "#c:plates/steel"
+  },
+  "pattern": [
+    "PGP",
+    "CFC",
+    "PMP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:oxidationfurnace"
+  }
+}

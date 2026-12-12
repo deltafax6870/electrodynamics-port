@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:wires/ceramic_iron",
+    "#c:dyes/black"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wireceramicinsulatedironblack"
+  }
+}

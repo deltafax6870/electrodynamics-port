@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "electrodynamics:motor",
+    "P": "minecraft:piston",
+    "S": "#c:plates/steel"
+  },
+  "pattern": [
+    "SSS",
+    "SMS",
+    "SPS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:electricpump"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "electrodynamics:raworeblocktin"
+  ],
+  "result": {
+    "count": 9,
+    "id": "electrodynamics:raworetin"
+  }
+}

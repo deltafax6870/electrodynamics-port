@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:circuits/basic",
+    "C": "minecraft:cauldron",
+    "F": "minecraft:furnace",
+    "I": "#c:plates/iron",
+    "M": "electrodynamics:motor"
+  },
+  "pattern": [
+    "IMI",
+    "BCB",
+    "IFI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:fermentationplant"
+  }
+}

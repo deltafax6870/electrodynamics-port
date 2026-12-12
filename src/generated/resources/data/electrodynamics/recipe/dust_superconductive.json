@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "#c:dusts/endereye",
+    "G": "#c:dusts/gold",
+    "S": "#c:dusts/silver"
+  },
+  "pattern": [
+    "#S#",
+    "G#G",
+    "#S#"
+  ],
+  "result": {
+    "count": 9,
+    "id": "electrodynamics:dustsuperconductive"
+  }
+}

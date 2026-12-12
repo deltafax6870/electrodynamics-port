@@ -1,0 +1,22 @@
+{
+  "type": "electrodynamics:chemical_mixer_recipe",
+  "fluidinputs": [
+    {
+      "amount": 1000,
+      "tag": "minecraft:water"
+    }
+  ],
+  "group": "electrodynamics",
+  "iteminputs": [
+    {
+      "count": 1,
+      "ingredient": "#c:oxides/trisulfur"
+    }
+  ],
+  "output": {
+    "amount": 2500,
+    "id": "electrodynamics:fluidsulfuricacid"
+  },
+  "ticks": 200,
+  "usagepertick": 400.0
+}

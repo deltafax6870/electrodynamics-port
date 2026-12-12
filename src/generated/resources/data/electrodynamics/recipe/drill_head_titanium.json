@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "#c:ingots/titanium",
+    "P": "#c:plates/titanium"
+  },
+  "pattern": [
+    " I ",
+    "IPI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:drillheadtitanium"
+  }
+}

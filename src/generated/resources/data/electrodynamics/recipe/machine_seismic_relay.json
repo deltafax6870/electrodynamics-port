@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "#c:gems/amethyst",
+    "C": "#c:circuits/ultimate",
+    "M": "electrodynamics:seismicmarker",
+    "P": "#c:plates/steel"
+  },
+  "pattern": [
+    "PAP",
+    "ACA",
+    "MAM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:seismicrelay"
+  }
+}

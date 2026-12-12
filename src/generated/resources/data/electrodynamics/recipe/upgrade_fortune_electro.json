@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "neoforge:ingredient_type": "voltaic:enchantmentingredient",
+      "enchantments": [
+        "c:increase_block_drops"
+      ],
+      "ingredient": "minecraft:enchanted_book",
+      "isStrict": false
+    },
+    "C": "#c:circuits/elite",
+    "P": "#c:plates/steel"
+  },
+  "pattern": [
+    "PCP",
+    "CBC",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltaic:upgradefortune"
+  }
+}

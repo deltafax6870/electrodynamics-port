@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "#c:dusts/netherite_scrap",
+    "S": "electrodynamics:wiresuperconductive",
+    "T": "#c:plates/titaniumcarbide"
+  },
+  "pattern": [
+    " S ",
+    "TNT",
+    "TNT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:carbynebattery"
+  }
+}

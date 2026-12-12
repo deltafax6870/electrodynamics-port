@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:storage_blocks/hslasteel",
+    "C": "#c:circuits/ultimate",
+    "L": "electrodynamics:carbynebattery",
+    "P": "#c:plates/hslasteel",
+    "R": "#c:rods/titaniumcarbide",
+    "S": "electrodynamics:wiresuperconductive",
+    "X": "electrodynamics:upgradetransformer"
+  },
+  "pattern": [
+    "CXS",
+    "LPR",
+    "BCS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:railgunplasma"
+  }
+}

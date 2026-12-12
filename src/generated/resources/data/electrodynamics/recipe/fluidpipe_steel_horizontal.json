@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "#c:ingots/steel"
+  },
+  "pattern": [
+    "III",
+    "   ",
+    "III"
+  ],
+  "result": {
+    "count": 4,
+    "id": "electrodynamics:pipesteel"
+  }
+}

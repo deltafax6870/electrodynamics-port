@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "#c:gems/amethyst",
+    "B": "electrodynamics:battery",
+    "C": "#c:circuits/basic",
+    "P": "#c:plates/steel",
+    "Q": "#c:gems/quartz"
+  },
+  "pattern": [
+    "PQP",
+    "ABA",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:seismicscanner"
+  }
+}

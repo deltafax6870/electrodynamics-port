@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "#c:circuits/basic",
+    "O": "electrodynamics:laminatedcoil",
+    "P": "#c:plates/stainlesssteel",
+    "T": "electrodynamics:downgradetransformer"
+  },
+  "pattern": [
+    "PPP",
+    "OTO",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:advanceddowngradetransformer"
+  }
+}

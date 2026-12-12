@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:circuits/basic",
+    "C": "minecraft:cactus",
+    "P": "#c:plates/steel"
+  },
+  "pattern": [
+    "C",
+    "B",
+    "P"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltaic:upgradeitemvoid"
+  }
+}

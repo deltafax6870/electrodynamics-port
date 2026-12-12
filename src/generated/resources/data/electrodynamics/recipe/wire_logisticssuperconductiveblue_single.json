@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:wires/logistical_superconductive",
+    "#c:dyes/blue"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wirelogisticssuperconductiveblue"
+  }
+}

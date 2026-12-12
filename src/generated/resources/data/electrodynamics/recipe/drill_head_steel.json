@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "#c:ingots/steel",
+    "P": "#c:plates/steel"
+  },
+  "pattern": [
+    " I ",
+    "IPI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:drillheadsteel"
+  }
+}

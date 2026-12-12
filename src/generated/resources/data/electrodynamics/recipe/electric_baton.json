@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:lithiumbattery",
+    "C": "#c:circuits/advanced",
+    "P": "#c:plastic",
+    "T": "#c:rods/steel"
+  },
+  "pattern": [
+    "  T",
+    "PT ",
+    "BC "
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:electricbaton"
+  }
+}

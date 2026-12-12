@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "#c:circuits/basic",
+    "G": "#c:gears/bronze",
+    "M": "electrodynamics:wiremill",
+    "W": "#c:wires/insulated_silver"
+  },
+  "pattern": [
+    "CGC",
+    "WMW",
+    "CGC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wiremilldouble"
+  }
+}

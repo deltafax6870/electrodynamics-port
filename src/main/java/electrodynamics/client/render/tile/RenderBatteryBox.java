@@ -1,0 +1,69 @@
+package electrodynamics.client.render.tile;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+
+import electrodynamics.client.ElectrodynamicsClientRegister;
+import electrodynamics.common.tile.electricitygrid.batteries.TileBatteryBox;
+import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.block.dispatch.BlockStateModelPart;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
+import net.minecraft.client.renderer.chunk.ChunkSectionLayer;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
+import voltaic.client.render.AbstractTileRenderer;
+import voltaic.prefab.tile.components.IComponentType;
+import voltaic.prefab.tile.components.type.ComponentElectrodynamic;
+import voltaic.prefab.utilities.RenderingUtils;
+import voltaic.prefab.utilities.math.MathUtils;
+
+public class RenderBatteryBox extends AbstractTileRenderer<TileBatteryBox> {
+
+    public RenderBatteryBox(BlockEntityRendererProvider.Context context) {
+	super(context);
+    }
+
+    @Override
+    public void render(TileBatteryBox tileEntityIn, float partialTicks, PoseStack matrixStackIn,
+	    MultiBufferSource bufferIn, int combinedLightIn, int combinedOverlayIn, Vec3 cameraPos) {
+	BlockStateModelPart ibakedmodel;
+	ComponentElectrodynamic el = tileEntityIn.requireComponent(IComponentType.Electrodynamic);
+	int stored = (int) (el.getJoulesStored() / el.getMaxJoulesStored() * 6);
+	ibakedmodel = switch (stored) {
+	case 1 -> minecraft().getModelManager().getStandaloneModel(ElectrodynamicsClientRegister.MODEL_BATTERYBOX2);
+	case 2 -> minecraft().getModelManager().getStandaloneModel(ElectrodynamicsClientRegister.MODEL_BATTERYBOX3);
+	case 3 -> minecraft().getModelManager().getStandaloneModel(ElectrodynamicsClientRegister.MODEL_BATTERYBOX4);
+	case 4 -> minecraft().getModelManager().getStandaloneModel(ElectrodynamicsClientRegister.MODEL_BATTERYBOX5);
+	case 5 -> minecraft().getModelManager().getStandaloneModel(ElectrodynamicsClientRegister.MODEL_BATTERYBOX6);
+	case 6 -> minecraft().getModelManager().getStandaloneModel(ElectrodynamicsClientRegister.MODEL_BATTERYBOX7);
+	default -> minecraft().getModelManager().getStandaloneModel(ElectrodynamicsClientRegister.MODEL_BATTERYBOX);
+	};
+
+	switch (tileEntityIn.getFacing()) {
+	case NORTH -> {
+	    matrixStackIn.mulPose(MathUtils.rotQuaternionDeg(0, 90, 0));
+	    // matrixStackIn.mulPose(new Quaternion(0, 90, 0, true));
+	    matrixStackIn.translate(-1, 0, 0);
+	}
+	case SOUTH -> {
+	    matrixStackIn.mulPose(MathUtils.rotQuaternionDeg(0, 270, 0));
+	    // matrixStackIn.mulPose(new Quaternion(0, 270, 0, true));
+	    matrixStackIn.translate(0, 0, -1);
+	}
+	case WEST -> {
+	    matrixStackIn.mulPose(MathUtils.rotQuaternionDeg(0, 180, 0));
+	    // matrixStackIn.mulPose(new Quaternion(0, 180, 0, true));
+	    matrixStackIn.translate(-1, 0, -1);
+	}
+	default -> {
+	}
+	}
+	matrixStackIn.translate(0.5, 0.5, 0.5);
+	RenderingUtils.renderModel(ibakedmodel, ChunkSectionLayer.SOLID, matrixStackIn, bufferIn, combinedLightIn,
+		combinedOverlayIn);
+    }
+
+    @Override
+    public AABB getRenderBoundingBox(TileBatteryBox blockEntity) {
+	return super.getRenderBoundingBox(blockEntity).inflate(2);
+    }
+}

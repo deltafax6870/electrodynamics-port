@@ -1,0 +1,22 @@
+{
+  "type": "electrodynamics:fermentation_plant_recipe",
+  "fluidinputs": [
+    {
+      "amount": 1000,
+      "tag": "minecraft:water"
+    }
+  ],
+  "group": "electrodynamics",
+  "iteminputs": [
+    {
+      "count": 3,
+      "ingredient": "minecraft:melon_slice"
+    }
+  ],
+  "output": {
+    "amount": 100,
+    "id": "electrodynamics:fluidethanol"
+  },
+  "ticks": 2000,
+  "usagepertick": 20.0
+}

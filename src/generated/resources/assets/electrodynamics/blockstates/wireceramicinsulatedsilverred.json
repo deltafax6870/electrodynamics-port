@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": {
+      "type": "voltaic:voltaiccableloader",
+      "inventory": "electrodynamics:block/wire/wireceramicinsulatedsilverred_side",
+      "none": "electrodynamics:block/wire/wireceramicinsulatedsilverred_none",
+      "wire": "electrodynamics:block/wire/wireceramicinsulatedsilverred_side"
+    }
+  }
+}

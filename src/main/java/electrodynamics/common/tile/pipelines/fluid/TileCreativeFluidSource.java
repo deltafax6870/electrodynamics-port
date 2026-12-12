@@ -1,0 +1,94 @@
+package electrodynamics.common.tile.pipelines.fluid;
+
+import electrodynamics.common.block.subtype.SubtypeMachine;
+import electrodynamics.common.inventory.container.tile.ContainerCreativeFluidSource;
+import electrodynamics.registers.ElectrodynamicsTiles;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.neoforged.neoforge.capabilities.Capabilities;
+import net.neoforged.neoforge.fluids.FluidStack;
+import net.neoforged.neoforge.fluids.capability.IFluidHandler;
+import net.neoforged.neoforge.fluids.capability.IFluidHandler.FluidAction;
+import net.neoforged.neoforge.fluids.capability.IFluidHandlerItem;
+import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
+import voltaic.prefab.tile.GenericTile;
+import voltaic.prefab.tile.components.IComponentType;
+import voltaic.prefab.tile.components.type.ComponentContainerProvider;
+import voltaic.prefab.tile.components.type.ComponentFluidHandlerSimple;
+import voltaic.prefab.tile.components.type.ComponentInventory;
+import voltaic.prefab.tile.components.type.ComponentTickable;
+import voltaic.prefab.utilities.BlockEntityUtils;
+
+public class TileCreativeFluidSource extends GenericTile {
+
+    public TileCreativeFluidSource(BlockPos worldPos, BlockState blockState) {
+	super(ElectrodynamicsTiles.TILE_CREATIVEFLUIDSOURCE.get(), worldPos, blockState);
+	addComponent(new ComponentTickable(this).tickServer(this::tickServer));
+
+	addComponent(new ComponentFluidHandlerSimple(128000, this, "")
+		.setOutputDirections(BlockEntityUtils.MachineDirection.values()));
+	addComponent(new ComponentInventory(this,
+		ComponentInventory.InventoryBuilder.newInv().bucketInputs(1).bucketOutputs(1))
+		.valid((slot, stack, i) -> net.neoforged.neoforge.fluids.FluidUtil.getFluidHandler(stack).orElse(null) != null));
+	addComponent(new ComponentContainerProvider(SubtypeMachine.creativefluidsource.tag(), this)
+		.createMenu((id, player) -> new ContainerCreativeFluidSource(id, player,
+			requireComponent(IComponentType.Inventory), getCoordsArray())));
+    }
+
+    private void tickServer(Level level, ComponentTickable tick) {
+	ComponentFluidHandlerSimple simple = (ComponentFluidHandlerSimple) requireComponent(
+		IComponentType.FluidHandler);
+	ComponentInventory inv = requireComponent(IComponentType.Inventory);
+
+	ItemStack input = inv.getItem(0);
+	ItemStack output = inv.getItem(1);
+
+	simple.setFluid(new FluidStack(simple.getFluid().getFluid(), simple.getCapacity()));
+
+	if (!input.isEmpty()) {
+	    IFluidHandlerItem handler = net.neoforged.neoforge.fluids.FluidUtil.getFluidHandler(input).orElse(null);
+
+	    if (handler != null) {
+		simple.setFluid(new FluidStack(handler.drain(Integer.MAX_VALUE, FluidAction.SIMULATE).getFluid(),
+			simple.getCapacity()));
+	    }
+	}
+
+	if (!output.isEmpty()) {
+	    IFluidHandlerItem handler = net.neoforged.neoforge.fluids.FluidUtil.getFluidHandler(output).orElse(null);
+
+	    if (handler != null) {
+		handler.fill(simple.getFluid().copy(), FluidAction.EXECUTE);
+		inv.setItem(1, handler.getContainer());
+	    }
+	}
+
+	Direction facing = getFacing();
+
+	for (Direction relative : simple.outputDirections) {
+	    Direction direction = BlockEntityUtils.getRelativeSide(facing, relative.getOpposite());
+	    BlockPos face = getBlockPos().relative(direction.getOpposite());
+	    BlockEntity faceTile = level.getBlockEntity(face);
+
+	    if (faceTile == null) {
+		continue;
+	    }
+
+	    IFluidHandler handler = electrodynamics.prefab.utilities.NativeCapabilityQueries.fluidBlock(level, faceTile.getBlockPos(),
+		    faceTile.getBlockState(), faceTile, direction);
+
+	    if (handler == null) {
+		continue;
+	    }
+
+	    for (FluidTank fluidTank : simple.asArray()) {
+		handler.fill(fluidTank.getFluid(), FluidAction.EXECUTE);
+	    }
+	}
+    }
+
+}

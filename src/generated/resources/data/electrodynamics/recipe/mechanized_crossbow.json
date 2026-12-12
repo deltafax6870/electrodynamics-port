@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "electrodynamics:battery",
+    "C": "#c:circuits/basic",
+    "M": "electrodynamics:motor",
+    "S": "#c:plates/steel",
+    "b": "minecraft:crossbow"
+  },
+  "pattern": [
+    " S ",
+    "SbC",
+    " MB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:mechanizedcrossbow"
+  }
+}

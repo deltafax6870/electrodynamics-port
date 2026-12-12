@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:glass_bottle",
+    "P": "#c:plates/bronze",
+    "W": "#c:wires/insulated_copper"
+  },
+  "pattern": [
+    "PBP",
+    "BWB",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltaic:upgradeexperience"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "#c:plates/bronze",
+    "C": "#c:circuits/basic",
+    "P": "electrodynamics:solarpanelplate",
+    "S": "#c:plates/steel"
+  },
+  "pattern": [
+    "PPP",
+    "BCB",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltaic:upgradeimprovedsolarcell"
+  }
+}

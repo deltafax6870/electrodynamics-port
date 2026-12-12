@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:wires/logistical_gold",
+    "#c:dyes/cyan"
+  ],
+  "result": {
+    "count": 1,
+    "id": "electrodynamics:wirelogisticswiregoldcyan"
+  }
+}
